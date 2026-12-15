@@ -7,7 +7,7 @@
   "licence": "MIT",
   "min_app_version": "0.40.0",
   "summary": "Export a sketch or flat pattern as a LightBurn .lbrn2 project, ready to cut.",
-  "category": "import-export",
+  "category": "importers",
   "tags": [
     "lightburn",
     "laser",
