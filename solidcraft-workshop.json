@@ -20,6 +20,10 @@
     {
       "asset": "lightburn-export.zip",
       "role": "package"
+    },
+    {
+      "path": "docs/cover_final.png",
+      "role": "image"
     }
   ]
 }
